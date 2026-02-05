@@ -1,0 +1,82 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+
+.App-link {
+  color: #61dafb;
+}
+
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+/*
+cutom css code 
+*/
+
+
+.bg-navbarcustom {
+
+  background-color:#283b81;
+  
+  }
+  
+  .navbar-dark .navbar-brand {
+    color: rgb(189, 207, 23) !important;
+    background-color: black;
+    border-radius: 0.5rem;
+    font-style: italic;
+    font-size: smaller;
+}
+
+.form-label {
+
+display: flex;
+
+}
+
+
+.table {
+
+ background-color: #b80b7b2b;
+
+}
+
+.page-link {
+
+  color: #b72aa5 !important;
+}
+
+.page-item.active .page-link {
+ 
+  background-color: #3e4841 !important;
+ 
+}
